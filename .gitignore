@@ -1,0 +1,43 @@
+# === Copyrighted Course Materials & Raw Archives (NEVER commit) ===
+materials/
+*.zip
+*.url
+
+# === Secrets & Environment Variables ===
+.env
+.env.local
+.env.*.local
+
+# === Raw & Large Data / Local Vector Databases ===
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/pdfs/
+data/raw/pdfs/*
+!data/raw/pdfs/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+chroma_db/
+vector_store/
+*.faiss
+*.pkl
+*.sqlite3
+
+# === Python & Virtual Environments ===
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# === Jupyter / IDE / OS ===
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
