@@ -21,7 +21,7 @@ class Settings(BaseSettings):
 
     # Google Gemini (Google AI Studio)
     google_api_key: str = Field(default="")
-    gemini_llm_model: str = Field(default="gemini-2.5-flash")
+    gemini_llm_model: str = Field(default="gemini-3.5-flash-lite")
     gemini_embedding_model: str = Field(default="models/gemini-embedding-001")
 
     # OpenRouter (Open-weight & multi-model gateway)

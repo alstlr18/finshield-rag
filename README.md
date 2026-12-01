@@ -48,7 +48,7 @@
 - [x] **Phase 0**: 프로젝트 구조화, `.venv`, Git 저장소 및 보안/저작권 `.gitignore` 세팅
 - [x] **Week 1**: RAG 개요, 파이프라인(청킹·임베딩·벡터 DB·하이브리드 검색·리랭킹), 프레임워크 이론 정리 → [학습 노트 & ADR-001](docs/study_notes/week01_rag_fundamentals.md)
 - [x] **Week 2**: AI-Ready 데이터 변환 실습 + `finshield.ingestion` ETL 모듈(품질 감사·관계성 탐지·JSON-LD/Markdown) 구현 → [학습 노트](docs/study_notes/week02_ai_ready_data.md) · [실습 코드](labs/week02_ai_ready_data/run_lab.py)
-- [ ] **Week 3**: LLM API 구조 & FAISS 벡터 검색 RAG 실습 + Vector Store 추상화
+- [x] **Week 3**: LLM API 구조 & FAISS 벡터 검색 RAG 실습 + 멀티 프로바이더 라우터·캐싱·Cosine FAISS 영구 저장소 구현 → [학습 노트](docs/study_notes/week03_llm_api_and_faiss_rag.md) · [실습 코드](labs/week03_faiss_rag/run_lab.py)
 - [ ] **Week 4**: 금융 PII 비식별화 + 오픈소스 LLM 벤치마크 + `finshield.security` 가드레일 구현
 - [ ] **Week 5**: ChromaDB + LangChain(LCEL) + 대화 메모리 + 실시간 금융 Tools 통합
 - [ ] **Week 6**: 실제 법령·보험 약관 PDF RAG + 페르소나 프롬프팅 + FastAPI/Streamlit 서비스 완성
