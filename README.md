@@ -46,7 +46,7 @@
 ## 주차별 학습 & 개발 로드맵
 
 - [x] **Phase 0**: 프로젝트 구조화, `.venv`, Git 저장소 및 보안/저작권 `.gitignore` 세팅
-- [ ] **Week 1**: RAG 개요, 파이프라인(청킹·임베딩·벡터 DB·하이브리드 검색·리랭킹), 프레임워크 이론 정리
+- [x] **Week 1**: RAG 개요, 파이프라인(청킹·임베딩·벡터 DB·하이브리드 검색·리랭킹), 프레임워크 이론 정리 → [학습 노트 & ADR-001](docs/study_notes/week01_rag_fundamentals.md)
 - [ ] **Week 2**: AI-Ready 데이터 변환 실습 + `finshield.ingestion` ETL 모듈 구현
 - [ ] **Week 3**: LLM API 구조 & FAISS 벡터 검색 RAG 실습 + Vector Store 추상화
 - [ ] **Week 4**: 금융 PII 비식별화 + 오픈소스 LLM 벤치마크 + `finshield.security` 가드레일 구현
